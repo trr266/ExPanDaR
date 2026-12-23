@@ -25,5 +25,5 @@ Imports:
     rio, zip, rlang
 RoxygenNote: 7.2.3
 Suggests:
-    gapminder, rmarkdown, htmltools, knitr, devtools, wbstats
+    gapminder, rmarkdown, htmltools, knitr, devtools, wbstats, testthat
 VignetteBuilder: knitr

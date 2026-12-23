@@ -33,7 +33,7 @@ prepare_by_group_violin_graph <- function(df, by_var, var,
   if (order_by_mean) df[, by_var] <-
     stats::reorder(df[, by_var], -df[, var], mean, na.rm = TRUE)
   plot <- ggplot2::ggplot(df, ggplot2::aes_string(x = by_var, y = var, fill = by_var)) +
-    ggplot2::geom_violin(...) + ggplot2::guides(fill = FALSE)
+    ggplot2::geom_violin(...) + ggplot2::guides(fill = "none")
   if (group_on_y) plot + ggplot2::coord_flip() else plot
 }
 
